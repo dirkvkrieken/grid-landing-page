@@ -1,0 +1,76 @@
+/*
+- Blue 200: hsl(224, 100%, 95%)
+- Blue 400: hsl(220, 100%, 64%)
+- Blue 600: hsl(228, 100%, 60%)
+- Blue 700: hsl(228, 99%, 58%)
+*/
+
+:root {
+  --blue-200: hsl(224, 100%, 95%);
+  --blue-400: hsl(220, 100%, 64%);
+  --blue-600: hsl(228, 100%, 60%);
+  --blue-700: hsl(228, 99%, 58%);
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("./assets/fonts/inter/inter-variable.ttf") format("truetype");
+  font-weight: 400, 500;
+  font-style: normal;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  background-color: var(--blue-700);
+  color: white;
+}
+
+h1 {
+  font-weight: 500;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--blue-400);
+}
+
+.menu {
+  display: none;
+}
+
+main {
+  display: grid;
+}
+
+.stats {
+  border: 1px solid black;
+}
+
+.stats-header {
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  background-color: white;
+  border-radius: 50%;
+}
